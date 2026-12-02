@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+
+# Official ASD-STE100 PDF (do not commit)
+*STE100*.pdf
+ASD-STE100*.pdf
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
