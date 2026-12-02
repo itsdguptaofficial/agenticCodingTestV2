@@ -1,0 +1,31 @@
+{
+  "name": "agentic-coding-test-v2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple Vercel-styled portfolio website prototype",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:coverage": "vitest run --coverage --passWithNoTests",
+    "lint": "eslint .",
+    "format": "prettier --write --no-error-on-unmatched-pattern \"**/*.{ts,html,css}\" \"*.{js,json}\"",
+    "format:check": "prettier --check --no-error-on-unmatched-pattern \"**/*.{ts,html,css}\" \"*.{js,json}\""
+  },
+  "devDependencies": {
+    "@eslint/css": "^0.10.0",
+    "@eslint/js": "^9.39.0",
+    "@html-eslint/eslint-plugin": "^0.37.0",
+    "@html-eslint/parser": "^0.37.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^9.39.0",
+    "eslint-config-prettier": "^10.1.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.5.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.38.0",
+    "vitest": "^5.1.2"
+  }
+}
