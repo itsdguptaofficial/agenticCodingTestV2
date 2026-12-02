@@ -1,0 +1,135 @@
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  z-index: 100;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  color: #000000;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.skip-link:focus-visible {
+  top: 16px;
+  /* Keep outline for WCAG 2.1 AA focus visibility in forced-colors mode. */
+  /* eslint-disable-next-line css/use-baseline */
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #000000;
+  border-bottom: 1px solid #222222;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 16px;
+  gap: 16px;
+}
+
+.site-brand {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.primary-nav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #000000;
+  border-bottom: 1px solid #222222;
+  padding: 16px;
+}
+
+.primary-nav.is-open {
+  display: block;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 4px 0;
+  color: #888888;
+  text-decoration: none;
+  font-size: 0.9375rem;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+.site-brand:focus-visible,
+.nav-toggle:focus-visible,
+.nav-link:focus-visible {
+  /* Keep outline for WCAG 2.1 AA focus visibility in forced-colors mode. */
+  /* eslint-disable-next-line css/use-baseline */
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (min-width: 640px) {
+  .header-inner {
+    padding: 16px 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .primary-nav {
+    display: block;
+    position: static;
+    border-bottom: none;
+    padding: 0;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .header-inner {
+    padding: 20px 32px;
+  }
+}
